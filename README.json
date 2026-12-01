@@ -348,7 +348,7 @@
                     "open_issues": 1271,
                     "owner": "tensorflow",
                     "repo": "models",
-                    "stars": 77631,
+                    "stars": 77632,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:06:00.244Z"
@@ -571,7 +571,7 @@
                 "open_issues": 7,
                 "owner": "mindsdb",
                 "repo": "mindshub",
-                "stars": 39900,
+                "stars": 39899,
                 "topics": [
                   "agents",
                   "ai",
@@ -608,7 +608,7 @@
                 "open_issues": 415,
                 "owner": "microsoft",
                 "repo": "nni",
-                "stars": 14370,
+                "stars": 14372,
                 "topics": [
                   "automated-machine-learning",
                   "automl",
@@ -973,7 +973,7 @@
                     "open_issues": 1271,
                     "owner": "tensorflow",
                     "repo": "models",
-                    "stars": 77631,
+                    "stars": 77632,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:06:00.244Z"
@@ -1033,7 +1033,7 @@
                     "open_issues": 54,
                     "owner": "Robert-JunWang",
                     "repo": "Pelee",
-                    "stars": 883,
+                    "stars": 884,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:06:00.244Z"
@@ -1262,7 +1262,7 @@
                     "open_issues": 1271,
                     "owner": "tensorflow",
                     "repo": "models",
-                    "stars": 77631,
+                    "stars": 77632,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:06:00.244Z"
@@ -1499,7 +1499,7 @@
                 "open_issues": 75,
                 "owner": "Tencent",
                 "repo": "PocketFlow",
-                "stars": 2913,
+                "stars": 2914,
                 "topics": [
                   "automl",
                   "computer-vision",
@@ -1649,7 +1649,7 @@
                 "open_issues": 415,
                 "owner": "microsoft",
                 "repo": "nni",
-                "stars": 14370,
+                "stars": 14372,
                 "topics": [
                   "automated-machine-learning",
                   "automl",
@@ -1766,7 +1766,7 @@
                     "open_issues": 5,
                     "owner": "krasserm",
                     "repo": "bayesian-machine-learning",
-                    "stars": 1921,
+                    "stars": 1922,
                     "topics": [
                       "bayesian-machine-learning",
                       "bayesian-methods",
@@ -1854,7 +1854,7 @@
             "open_issues": 29,
             "owner": "sovrasov",
             "repo": "flops-counter.pytorch",
-            "stars": 2984,
+            "stars": 2985,
             "topics": [
               "deep-neural-networks",
               "deeplearning",
@@ -1916,7 +1916,7 @@
             "open_issues": 7,
             "owner": "amusi",
             "repo": "awesome-object-detection",
-            "stars": 7520,
+            "stars": 7521,
             "topics": [
               "computer-vision",
               "deep-learning",
@@ -1984,7 +1984,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:16:08.153Z",
+    "last_updated": "2026-12-01T06:05:24.784Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of high-quality (newest) AutoML works and lightweight models including 1.) Neural Architecture Search, 2.) Lightweight Structures, 3.) Model Compression, Quantization and Acceleration, 4.) Hyperparameter Optimization, 5.) Automated Feature Engineering.",
@@ -1996,7 +1996,7 @@
       "open_issues": 2,
       "owner": "guan-yuan",
       "repo": "Awesome-AutoML-and-Lightweight-Models",
-      "stars": 853,
+      "stars": 852,
       "topics": [
         "architecture-search",
         "automated-feature-engineering",
